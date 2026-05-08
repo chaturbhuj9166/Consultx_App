@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "ConsultX Attendance",
+    "slug": "consultx-attendance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#07111f"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#07111f"
+      },
+      "package": "com.premjoshi.consultxattendance"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "74b6d96b-88a5-4056-ac91-6f7939ea01ef"
+      }
+    }
+  }
+}
